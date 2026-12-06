@@ -10,9 +10,9 @@ A clean, Linux-inspired Windows desktop rice bringing tiling window management, 
 
 ## Included Components
 
-* **[GlazeWM](https://github.com):** A tiling window manager for Windows inspired by i3 and Polybar, providing keyboard-driven workspace management and automatic window tiling.
-* **[YASB (Yet Another Status Bar)](https://github.com):** A lightweight, customizable top status bar built with Python and styled via CSS for workspaces, system stats, media controls, and clock widgets.
-* **[Flow Launcher](https://github.com):** A fast, extensible application launcher and quick search tool matching the desktop theme.
+* **[GlazeWM](https://github.com/glzr-io/glazewm):** A tiling window manager for Windows inspired by i3 and Polybar, providing keyboard-driven workspace management and automatic window tiling.
+* **[YASB (Yet Another Status Bar)](https://github.com/amnweb/yasb)):** A lightweight, customizable top status bar built with Python and styled via CSS for workspaces, system stats, media controls, and clock widgets.
+* **[Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher):** A fast, extensible application launcher and quick search tool matching the desktop theme.
 * **Wallpaper:** Custom desktop wallpaper included in `wallpaper/` and applied automatically during setup.
 
 ---
@@ -39,7 +39,7 @@ You can install and configure Wintalia directly from PowerShell without manually
 2. Run the following command:
 
 ```powershell
-irm https://githubusercontent.com | iex
+irm https://raw.githubusercontent.com/NiriXD/Wintalia/main/install.ps1 | iex
 ```
 
 ### What the Installer Does
