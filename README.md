@@ -2,8 +2,9 @@
 
 A clean, Linux-inspired Windows desktop rice bringing tiling window management, a minimalist status bar, and fast keyboard-driven navigation to Windows 10 and Windows 11.
 
-![Desktop Preview](wallpaper/wallpaper.png)
-*(Replace this image path with a full screenshot of your desktop setup)*
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a0046028-8c42-41af-a972-093c5975adb9" />
+
 
 ---
 
