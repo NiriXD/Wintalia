@@ -73,6 +73,6 @@ If you prefer to inspect or modify the configuration files before installing:
 
 ## Post-Install Notes
 
-* **Bar Icons:** If status bar icons render as empty boxes on Windows 10, install **Segoe Fluent Icons** or a **Nerd Font** (such as JetBrainsMono Nerd Font) so all glyphs display properly.
-* **Shortcut Conflicts:** Flow Launcher defaults to `Alt + Space`. If you use `Alt` as your GlazeWM modifier key, change Flow Launcher's activation hotkey in its settings (e.g., to `Ctrl + Space` or `Alt + D`).
-* **Windows Taskbar:** For the cleanest look with YASB at the top of the screen, enable **Automatically hide the taskbar** in Windows Taskbar settings.
+* **Bar Icons:** If status bar icons render as empty boxes on Windows 10, install **Segoe Fluent Icons** and JetBrainsMono Nerd Font so all glyphs display properly.
+* **Shortcut Conflicts:** Flow Launcher defaults to `Alt + Space` (Set to Ctrl+Space in this config). If you use `Ctrl` as your GlazeWM modifier key, change Flow Launcher's activation hotkey in its settings (e.g., to `Alt + Space` or `Alt + D`).
+* **Windows Taskbar:** For the cleanest look with YASB at the top of the screen, enable **Automatically hide the taskbar** in Windows Taskbar settings (Or use [thide](https://github.com/amnweb/thide))
