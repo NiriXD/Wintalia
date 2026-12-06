@@ -1,0 +1,15 @@
+﻿flow-launcher/Logs/
+flow-launcher/Cache/
+flow-launcher/Environments/
+flow-launcher/Settings/QueryHistory.json
+flow-launcher/Settings/UserSelectedRecord.json
+**/*.log
+yasb/__pycache__/
+yasb/*.pyc
+glazewm/*.log
+.rice-backup-*/
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+*.tmp
