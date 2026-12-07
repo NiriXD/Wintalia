@@ -1,4 +1,6 @@
-# Wintalia
+<p align="center">
+  <img src="assets/wintalia-banner.svg" alt="Wintalia" width="100%">
+</p>
 
 A clean, Linux-inspired Windows desktop rice bringing tiling window management, a minimalist status bar, and fast keyboard-driven navigation to Windows 10 and Windows 11.
 
